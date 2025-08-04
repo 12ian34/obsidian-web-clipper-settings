@@ -1,0 +1,440 @@
+{
+  "migrationVersion": 1,
+  "property_types": [
+    {
+      "name": "title",
+      "type": "text",
+      "defaultValue": "{{title}}"
+    },
+    {
+      "name": "author",
+      "type": "multitext",
+      "defaultValue": "{{author|split:\", \"|wikilink|join}}"
+    },
+    {
+      "name": "published",
+      "type": "date",
+      "defaultValue": "{{published|date:\"YYYY-MM-DD\"}}"
+    },
+    {
+      "name": "created",
+      "type": "date",
+      "defaultValue": "{{time|date:\"YYYY-MM-DDTHH:mm:ssZ\"}}"
+    },
+    {
+      "name": "description",
+      "type": "text",
+      "defaultValue": "{{description}}"
+    },
+    {
+      "name": "tags",
+      "type": "multitext"
+    },
+    {
+      "name": "summary",
+      "type": "text",
+      "defaultValue": "{{\"a summary of the page\"}}"
+    },
+    {
+      "name": "url",
+      "type": "text",
+      "defaultValue": "{{url}}"
+    },
+    {
+      "name": "yt-related",
+      "type": "text",
+      "defaultValue": "[[Videos]]"
+    },
+    {
+      "name": "yt-duration",
+      "type": "text",
+      "defaultValue": "{{schema:@VideoObject:duration|replace:\"PT\",\"\",\"S\",\"\"}}"
+    },
+    {
+      "name": "meta-author",
+      "type": "text",
+      "defaultValue": "{{meta:name:author|wikilink}}"
+    },
+    {
+      "name": "image",
+      "type": "text",
+      "defaultValue": "{{image}}"
+    },
+    {
+      "name": "yt-description",
+      "type": "text",
+      "defaultValue": "{{schema:@VideoObject:description}}"
+    },
+    {
+      "name": "domain",
+      "type": "text",
+      "defaultValue": "{{domain|wikilink}}"
+    },
+    {
+      "name": "subject",
+      "type": "text",
+      "defaultValue": "{{\"isolate the singular topic of this page - usually as a proper noun but always in lower case. this doesn't have to just be one word but most of the time it is unless the full phrase is a noun\"|wikilink}}"
+    },
+    {
+      "name": "reviewed",
+      "type": "checkbox",
+      "defaultValue": "false"
+    }
+  ],
+  "interpreter_settings": {
+    "interpreterModel": "1754220699047",
+    "models": [
+      {
+        "id": "1754220699047",
+        "providerId": "1754219954911",
+        "providerModelId": "gpt-4.1-2025-04-14",
+        "name": "GPT-4.1",
+        "enabled": false
+      }
+    ],
+    "providers": [
+      {
+        "id": "1754219954911",
+        "name": "OpenAI",
+        "baseUrl": "https://api.openai.com/v1/chat/completions",
+        "apiKey": "",
+        "apiKeyRequired": true
+      }
+    ],
+    "interpreterEnabled": true,
+    "interpreterAutoRun": true,
+    "defaultPromptContext": ""
+  },
+  "template_1754158700301n9ofih8i1": {
+    "id": "1754158700301n9ofih8i1",
+    "name": "Default",
+    "behavior": "create",
+    "noteNameFormat": "{{title}}",
+    "path": "clippings",
+    "noteContentFormat": "{{content}}",
+    "context": "{{fullHtml}}",
+    "properties": [
+      {
+        "id": "17541587003014aqor71qa",
+        "name": "created",
+        "value": "{{time|date:\\\"YYYY-MM-DDTHH:mm:ssZ\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1754158700301ek9gbzk61",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "17541587003010xev37qgt",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1754312378574qb2ie63nm",
+        "name": "domain",
+        "value": "{{domain|wikilink}}",
+        "type": "text"
+      },
+      {
+        "id": "1754158700301vtjytc6ro",
+        "name": "published",
+        "value": "{{published|date:\\\"YYYY-MM-DD\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1754158700301lrqa6jue3",
+        "name": "author",
+        "value": "{{author|split:\\\", \\\"|wikilink|join}}",
+        "type": "multitext"
+      },
+      {
+        "id": "17543092635836kduchs82",
+        "name": "meta-author",
+        "value": "{{meta:name:author|wikilink}}",
+        "type": "text"
+      },
+      {
+        "id": "1754311891955997dbdsvl",
+        "name": "subject",
+        "value": "{{\\\"isolate the singular topic of this page - usually as a proper noun but always in lower case. this doesn't have to just be one word but most of the time it is unless the full phrase is a noun\\\"|wikilink}}",
+        "type": "text"
+      },
+      {
+        "id": "1754158700301v3qi0znnr",
+        "name": "description",
+        "value": "{{description}}",
+        "type": "text"
+      },
+      {
+        "id": "1754158700301kled29n04",
+        "name": "tags",
+        "value": "clippings, {{\\\"space separated list of (useful, concise and helpful for storage and organisation) single word or hyphenated tags that are relevant to the page content, but also the type of content being stored e.g. blog, tutorial, idea, article, writing etc\\\"}}",
+        "type": "multitext"
+      },
+      {
+        "id": "17542208760463kukqyb8l",
+        "name": "summary",
+        "value": "{{\\\"a summary of the page\\\"}}",
+        "type": "text"
+      },
+      {
+        "id": "17543070566667rgupd2hf",
+        "name": "image",
+        "value": "{{image}}",
+        "type": "text"
+      },
+      {
+        "id": "175431327314524dlf6ltv",
+        "name": "reviewed",
+        "value": "false",
+        "type": "checkbox"
+      }
+    ],
+    "triggers": [
+      "/.*/"
+    ],
+    "vault": "notes"
+  },
+  "template_17543053818480l8x38y": {
+    "schemaVersion": "0.1.0",
+    "name": "youtube",
+    "behavior": "create",
+    "noteContentFormat": "![{{title}}]({{schema:@VideoObject:embedUrl|replace:\"embed/\":\"watch?v=\"}})\n\n## description\n\n{{schema:@VideoObject:description}}\n\n\n## transcript\n\n{{selectorHtml:.ytd-transcript-segment-list-renderer|first|replace:\"&nbsp;\":\" \"|join|markdown}}\n\n## my notes",
+    "properties": [
+      {
+        "id": "1754305381856bi09ncp",
+        "name": "created",
+        "value": "{{time|date:\\\"YYYY-MM-DDTHH:mm:ssZ\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1754305381856iok3rod",
+        "name": "title",
+        "value": "{{schema:@VideoObject:name}}",
+        "type": "text"
+      },
+      {
+        "id": "1754305381856b3acbl4",
+        "name": "url",
+        "value": "{{schema:@VideoObject:embedUrl|replace:\\\"embed/\\\":\\\"watch?v=\\\"}}",
+        "type": "text"
+      },
+      {
+        "id": "175431248578358o81k6kf",
+        "name": "domain",
+        "value": "{{domain|wikilink}}",
+        "type": "text"
+      },
+      {
+        "id": "1754305381856ip8qt0j",
+        "name": "published",
+        "value": "{{schema:@VideoObject:uploadDate|date:\\\"YYYY-MM-DD\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1754305381856vu273sv",
+        "name": "author",
+        "value": "{{schema:@VideoObject:author|wikilink}}",
+        "type": "multitext"
+      },
+      {
+        "id": "1754309285266bdzh7z6kh",
+        "name": "meta-author",
+        "value": "{{meta:name:author|wikilink}}",
+        "type": "text"
+      },
+      {
+        "id": "1754312543811ov3u4yu8f",
+        "name": "subject",
+        "value": "{{\\\"isolate the singular topic of this video - usually as a proper noun but always in lower case. this doesn't have to just be one word but most of the time it is unless the full phrase is a noun\\\"|wikilink}}",
+        "type": "text"
+      },
+      {
+        "id": "1754306171448ewgctcguk",
+        "name": "description",
+        "value": "{{description}}",
+        "type": "text"
+      },
+      {
+        "id": "17543061885297cihijct7",
+        "name": "tags",
+        "value": "clippings, youtube, {{\\\"space separated list of (useful, concise and helpful for storage and organisation) single word or hyphenated tags that are relevant to the page content, but also the type of content being stored e.g. blog, tutorial, idea, article, writing etc\\\"}}",
+        "type": "multitext"
+      },
+      {
+        "id": "1754306062881yf9cwrvnm",
+        "name": "summary",
+        "value": "{{\\\"a summary of the video\\\"}}",
+        "type": "text"
+      },
+      {
+        "id": "1754307076700p0exhibmk",
+        "name": "image",
+        "value": "{{image}}",
+        "type": "text"
+      },
+      {
+        "id": "1754305381856173r1p3",
+        "name": "yt-related",
+        "value": "[[Videos]]",
+        "type": "text"
+      },
+      {
+        "id": "1754305381856mnccujr",
+        "name": "yt-duration",
+        "value": "{{schema:@VideoObject:duration|replace:\\\"PT\\\",\\\"\\\",\\\"S\\\",\\\"\\\"}}",
+        "type": "text"
+      },
+      {
+        "id": "1754307379617xhvntcx3n",
+        "name": "yt-description",
+        "value": "{{schema:@VideoObject:description}}",
+        "type": "text"
+      },
+      {
+        "id": "1754313356015esiamq8tt",
+        "name": "reviewed",
+        "value": "false",
+        "type": "checkbox"
+      }
+    ],
+    "triggers": [
+      "https://www.youtube.com/watch"
+    ],
+    "noteNameFormat": "{{schema:@VideoObject:author}} - {{schema:@VideoObject:name|safe_name|trim}}",
+    "path": "clippings",
+    "id": "17543053818480l8x38y",
+    "context": "",
+    "vault": "notes"
+  },
+  "template_1754254973757isgagv1": {
+    "schemaVersion": "0.1.0",
+    "name": "wiki",
+    "behavior": "create",
+    "noteContentFormat": "{{selectorHtml:#mw-content-text|remove_html:(\".navbox,.printfooter,.side-box\")|markdown}}",
+    "properties": [
+      {
+        "id": "1754254973766iuhyv0e",
+        "name": "created",
+        "value": "{{time|date:\\\"YYYY-MM-DDTHH:mm:ssZ\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "175425497376648xn7n3",
+        "name": "title",
+        "value": "{{title}}",
+        "type": "text"
+      },
+      {
+        "id": "1754254973766htbwt8y",
+        "name": "url",
+        "value": "{{url}}",
+        "type": "text"
+      },
+      {
+        "id": "1754312497024mcgi0gbam",
+        "name": "domain",
+        "value": "{{domain|wikilink}}",
+        "type": "text"
+      },
+      {
+        "id": "1754306025877yy1df5g40",
+        "name": "published",
+        "value": "{{published|date:\\\"YYYY-MM-DD\\\"}}",
+        "type": "date"
+      },
+      {
+        "id": "1754254973766xqv36b8",
+        "name": "author",
+        "value": "{{\\\"wikipedia\\\"|wikilink}}",
+        "type": "multitext"
+      },
+      {
+        "id": "1754309278077jvw4ov19u",
+        "name": "meta-author",
+        "value": "{{meta:name:author|wikilink}}",
+        "type": "text"
+      },
+      {
+        "id": "1754312552735lylo2z28a",
+        "name": "subject",
+        "value": "{{\\\"isolate the singular topic of this page - usually as a proper noun but always in lower case. this doesn't have to just be one word but most of the time it is unless the full phrase is a noun\\\"|wikilink}}",
+        "type": "text"
+      },
+      {
+        "id": "1754254973766gz3ofp4",
+        "name": "description",
+        "value": "{{description}}",
+        "type": "text"
+      },
+      {
+        "id": "1754254973766h13t7uh",
+        "name": "tags",
+        "value": "clippings, wikipedia, {{\\\"space separated list of (useful, concise and helpful for storage and organisation) single word tags that are relevant to the page content, but also the type of content being stored e.g. blog, tutorial, idea, article, writing etc\\\"}}",
+        "type": "multitext"
+      },
+      {
+        "id": "17542550944555744d60s3",
+        "name": "summary",
+        "value": "{{\\\"a summary of the page\\\"}}",
+        "type": "text"
+      },
+      {
+        "id": "1754307066090vghgt8vjq",
+        "name": "image",
+        "value": "{{image}}",
+        "type": "text"
+      },
+      {
+        "id": "175431335993450vtc1x63",
+        "name": "reviewed",
+        "value": "false",
+        "type": "checkbox"
+      }
+    ],
+    "triggers": [
+      "/https?\\:\\/\\/([\\w\\.]+)wikipedia.org\\/wiki\\/([\\w]+\\_?)+/"
+    ],
+    "noteNameFormat": "{{title}}",
+    "path": "clippings",
+    "id": "1754254973757isgagv1",
+    "context": "",
+    "vault": "notes"
+  },
+  "template_list": [
+    "1754254973757isgagv1",
+    "17543053818480l8x38y",
+    "1754158700301n9ofih8i1"
+  ],
+  "general_settings": {
+    "showMoreActionsButton": false,
+    "betaFeatures": false,
+    "legacyMode": false,
+    "silentOpen": false,
+    "saveBehavior": "addToObsidian"
+  },
+  "vaults": [
+    "notes"
+  ],
+  "reader_settings": {
+    "fontSize": 1.5,
+    "lineHeight": 1.6,
+    "maxWidth": 38,
+    "theme": "default",
+    "themeMode": "auto"
+  },
+  "highlighter_settings": {
+    "highlighterEnabled": true,
+    "alwaysShowHighlights": true,
+    "highlightBehavior": "highlight-inline"
+  },
+  "stats": {
+    "addToObsidian": 54,
+    "saveFile": 0,
+    "copyToClipboard": 0,
+    "share": 0
+  }
+}
