@@ -1,110 +1,13 @@
 {
   "migrationVersion": 1,
-  "property_types": [
-    {
-      "name": "title",
-      "type": "text",
-      "defaultValue": "{{title}}"
-    },
-    {
-      "name": "author",
-      "type": "multitext",
-      "defaultValue": "{{author|split:\", \"|wikilink|join}}"
-    },
-    {
-      "name": "published",
-      "type": "date",
-      "defaultValue": "{{published|date:\"YYYY-MM-DD\"}}"
-    },
-    {
-      "name": "created",
-      "type": "date",
-      "defaultValue": "{{time|date:\"YYYY-MM-DDTHH:mm:ssZ\"}}"
-    },
-    {
-      "name": "description",
-      "type": "text",
-      "defaultValue": "{{description}}"
-    },
-    {
-      "name": "tags",
-      "type": "multitext"
-    },
-    {
-      "name": "summary",
-      "type": "text",
-      "defaultValue": "{{\"a summary of the page\"}}"
-    },
-    {
-      "name": "url",
-      "type": "text",
-      "defaultValue": "{{url}}"
-    },
-    {
-      "name": "yt-related",
-      "type": "text",
-      "defaultValue": "[[Videos]]"
-    },
-    {
-      "name": "yt-duration",
-      "type": "text",
-      "defaultValue": "{{schema:@VideoObject:duration|replace:\"PT\",\"\",\"S\",\"\"}}"
-    },
-    {
-      "name": "meta-author",
-      "type": "text",
-      "defaultValue": "{{meta:name:author|wikilink}}"
-    },
-    {
-      "name": "image",
-      "type": "text",
-      "defaultValue": "{{image}}"
-    },
-    {
-      "name": "yt-description",
-      "type": "text",
-      "defaultValue": "{{schema:@VideoObject:description}}"
-    },
-    {
-      "name": "domain",
-      "type": "text",
-      "defaultValue": "{{domain|wikilink}}"
-    },
-    {
-      "name": "subject",
-      "type": "text",
-      "defaultValue": "{{\"isolate the singular topic of this page - usually as a proper noun but always in lower case. this doesn't have to just be one word but most of the time it is unless the full phrase is a noun\"|wikilink}}"
-    },
-    {
-      "name": "reviewed",
-      "type": "checkbox",
-      "defaultValue": "false"
-    }
+  "vaults": [
+    "notes"
   ],
-  "interpreter_settings": {
-    "interpreterModel": "1754220699047",
-    "models": [
-      {
-        "id": "1754220699047",
-        "providerId": "1754219954911",
-        "providerModelId": "gpt-4.1-2025-04-14",
-        "name": "GPT-4.1",
-        "enabled": false
-      }
-    ],
-    "providers": [
-      {
-        "id": "1754219954911",
-        "name": "OpenAI",
-        "baseUrl": "https://api.openai.com/v1/chat/completions",
-        "apiKey": "",
-        "apiKeyRequired": true
-      }
-    ],
-    "interpreterEnabled": true,
-    "interpreterAutoRun": true,
-    "defaultPromptContext": ""
-  },
+  "template_list": [
+    "1754254973757isgagv1",
+    "17543053818480l8x38y",
+    "1754158700301n9ofih8i1"
+  ],
   "template_1754158700301n9ofih8i1": {
     "id": "1754158700301n9ofih8i1",
     "name": "Default",
@@ -149,12 +52,6 @@
         "name": "author",
         "value": "{{author|split:\\\", \\\"|wikilink|join}}",
         "type": "multitext"
-      },
-      {
-        "id": "17543092635836kduchs82",
-        "name": "meta-author",
-        "value": "{{meta:name:author|wikilink}}",
-        "type": "text"
       },
       {
         "id": "1754311891955997dbdsvl",
@@ -241,12 +138,6 @@
         "type": "multitext"
       },
       {
-        "id": "1754309285266bdzh7z6kh",
-        "name": "meta-author",
-        "value": "{{meta:name:author|wikilink}}",
-        "type": "text"
-      },
-      {
         "id": "1754312543811ov3u4yu8f",
         "name": "subject",
         "value": "{{\\\"isolate the singular topic of this video - usually as a proper noun but always in lower case. this doesn't have to just be one word but most of the time it is unless the full phrase is a noun\\\"|wikilink}}",
@@ -310,6 +201,13 @@
     "context": "",
     "vault": "notes"
   },
+  "reader_settings": {
+    "fontSize": 1.5,
+    "lineHeight": 1.6,
+    "maxWidth": 38,
+    "theme": "default",
+    "themeMode": "auto"
+  },
   "template_1754254973757isgagv1": {
     "schemaVersion": "0.1.0",
     "name": "wiki",
@@ -351,12 +249,6 @@
         "name": "author",
         "value": "{{\\\"wikipedia\\\"|wikilink}}",
         "type": "multitext"
-      },
-      {
-        "id": "1754309278077jvw4ov19u",
-        "name": "meta-author",
-        "value": "{{meta:name:author|wikilink}}",
-        "type": "text"
       },
       {
         "id": "1754312552735lylo2z28a",
@@ -404,11 +296,35 @@
     "context": "",
     "vault": "notes"
   },
-  "template_list": [
-    "1754254973757isgagv1",
-    "17543053818480l8x38y",
-    "1754158700301n9ofih8i1"
-  ],
+  "interpreter_settings": {
+    "interpreterModel": "1754220699047",
+    "models": [
+      {
+        "id": "1754220699047",
+        "providerId": "1754219954911",
+        "providerModelId": "gpt-4.1-2025-04-14",
+        "name": "GPT-4.1",
+        "enabled": false
+      }
+    ],
+    "providers": [
+      {
+        "id": "1754219954911",
+        "name": "OpenAI",
+        "baseUrl": "https://api.openai.com/v1/chat/completions",
+        "apiKey": "",
+        "apiKeyRequired": true
+      }
+    ],
+    "interpreterEnabled": true,
+    "interpreterAutoRun": true,
+    "defaultPromptContext": ""
+  },
+  "highlighter_settings": {
+    "highlighterEnabled": true,
+    "alwaysShowHighlights": true,
+    "highlightBehavior": "highlight-inline"
+  },
   "general_settings": {
     "showMoreActionsButton": false,
     "betaFeatures": false,
@@ -416,23 +332,84 @@
     "silentOpen": false,
     "saveBehavior": "addToObsidian"
   },
-  "vaults": [
-    "notes"
+  "property_types": [
+    {
+      "name": "title",
+      "type": "text",
+      "defaultValue": "{{title}}"
+    },
+    {
+      "name": "author",
+      "type": "multitext",
+      "defaultValue": "{{author|split:\", \"|wikilink|join}}"
+    },
+    {
+      "name": "published",
+      "type": "date",
+      "defaultValue": "{{published|date:\"YYYY-MM-DD\"}}"
+    },
+    {
+      "name": "created",
+      "type": "date",
+      "defaultValue": "{{time|date:\"YYYY-MM-DDTHH:mm:ssZ\"}}"
+    },
+    {
+      "name": "description",
+      "type": "text",
+      "defaultValue": "{{description}}"
+    },
+    {
+      "name": "tags",
+      "type": "multitext"
+    },
+    {
+      "name": "summary",
+      "type": "text",
+      "defaultValue": "{{\"a summary of the page\"}}"
+    },
+    {
+      "name": "url",
+      "type": "text",
+      "defaultValue": "{{url}}"
+    },
+    {
+      "name": "yt-related",
+      "type": "text",
+      "defaultValue": "[[Videos]]"
+    },
+    {
+      "name": "yt-duration",
+      "type": "text",
+      "defaultValue": "{{schema:@VideoObject:duration|replace:\"PT\",\"\",\"S\",\"\"}}"
+    },
+    {
+      "name": "image",
+      "type": "text",
+      "defaultValue": "{{image}}"
+    },
+    {
+      "name": "yt-description",
+      "type": "text",
+      "defaultValue": "{{schema:@VideoObject:description}}"
+    },
+    {
+      "name": "domain",
+      "type": "text",
+      "defaultValue": "{{domain|wikilink}}"
+    },
+    {
+      "name": "subject",
+      "type": "text",
+      "defaultValue": "{{\"isolate the singular topic of this page - usually as a proper noun but always in lower case. this doesn't have to just be one word but most of the time it is unless the full phrase is a noun\"|wikilink}}"
+    },
+    {
+      "name": "reviewed",
+      "type": "checkbox",
+      "defaultValue": "false"
+    }
   ],
-  "reader_settings": {
-    "fontSize": 1.5,
-    "lineHeight": 1.6,
-    "maxWidth": 38,
-    "theme": "default",
-    "themeMode": "auto"
-  },
-  "highlighter_settings": {
-    "highlighterEnabled": true,
-    "alwaysShowHighlights": true,
-    "highlightBehavior": "highlight-inline"
-  },
   "stats": {
-    "addToObsidian": 54,
+    "addToObsidian": 57,
     "saveFile": 0,
     "copyToClipboard": 0,
     "share": 0
